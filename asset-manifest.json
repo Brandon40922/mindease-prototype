@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/mindease-prototype/static/css/main.e6c13ad2.css",
+    "main.js": "/mindease-prototype/static/js/main.5e03d748.js",
+    "static/js/453.f796dbb8.chunk.js": "/mindease-prototype/static/js/453.f796dbb8.chunk.js",
+    "index.html": "/mindease-prototype/index.html",
+    "main.e6c13ad2.css.map": "/mindease-prototype/static/css/main.e6c13ad2.css.map",
+    "main.5e03d748.js.map": "/mindease-prototype/static/js/main.5e03d748.js.map",
+    "453.f796dbb8.chunk.js.map": "/mindease-prototype/static/js/453.f796dbb8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.5e03d748.js"
+  ]
+}
